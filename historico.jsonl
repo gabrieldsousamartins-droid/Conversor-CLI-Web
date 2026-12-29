@@ -1,0 +1,6 @@
+{"timestamp": "2026-12-28T18:21:22.053343+00:00", "categoria": "temperatura", "valor": 100.0, "origem": "C", "destino": "F", "resultado": 212.0}
+{"timestamp": "2026-12-28T18:23:32.303917+00:00", "categoria": "moeda", "valor": 10.0, "origem": "USD", "destino": "BRL", "resultado": 56.486324660799625}
+{"timestamp": "2026-12-28T18:23:32.386694+00:00", "categoria": "moeda", "valor": 10.0, "origem": "USD", "destino": "BRL", "resultado": 56.486324660799625}
+{"timestamp": "2026-12-28T18:23:32.399660+00:00", "categoria": "temperatura", "valor": 100.0, "origem": "C", "destino": "F", "resultado": 212.0}
+{"timestamp": "2026-12-28T18:24:59.076543+00:00", "categoria": "moeda", "valor": 10.0, "origem": "USD", "destino": "BRL", "resultado": 56.486324660799625}
+{"timestamp": "2026-12-28T18:24:59.665501+00:00", "categoria": "temperatura", "valor": 100.0, "origem": "C", "destino": "F", "resultado": 212.0}
