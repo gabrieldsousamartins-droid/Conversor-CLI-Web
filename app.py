@@ -132,7 +132,7 @@ def _executar_conversao(
 @app.get("/")
 def index():
     historico = ler_historico(CAMINHO_HISTORICO, limite=15)
-    return render_template_string(HTML_TEMPLATE, historico=historico, resultado=dados, erro=None)
+    return render_template_string(HTML_TEMPLATE, historico=historico, resultado=None, erro=None)
 
 @app.post("/")
 def index_post():
