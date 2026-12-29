@@ -67,6 +67,7 @@ HTML_TEMPLATE = """<!doctype html>
             </tbody>
         </table>
     </div>
+    {% endif %}
 </body>
 </html>
 """
